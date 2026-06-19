@@ -1,0 +1,35 @@
+# Arquivo de dados do grafo de creches
+# Linhas iniciadas com # sao comentarios e devem ser ignoradas na leitura
+#
+# Secao VERTICES: lista os nomes das creches (um por linha)
+# Secao ARESTAS: cada linha possui "CrecheA;CrecheB;distancia"
+#
+VERTICES
+PedroFernandes
+JoanaTimoteo
+FranciscoPauloDeOliveira
+HerculanoDeMelo
+AmaroCavalcante
+JoaoGama
+HiginoRoberto
+AnaReinaldo
+PorfiroGabrielDosAnjos
+AntonioMartins
+JoseVicente
+FIM_VERTICES
+
+ARESTAS
+PedroFernandes;FranciscoPauloDeOliveira;3.6
+PedroFernandes;HerculanoDeMelo;14.5
+PedroFernandes;JoaoGama;11.4
+JoanaTimoteo;AmaroCavalcante;2.9
+JoanaTimoteo;AnaReinaldo;5.7
+AmaroCavalcante;AnaReinaldo;5.7
+FranciscoPauloDeOliveira;JoaoGama;14.7
+JoaoGama;AnaReinaldo;13.6
+JoaoGama;PorfiroGabrielDosAnjos;7.6
+HiginoRoberto;PorfiroGabrielDosAnjos;1.5
+HiginoRoberto;AntonioMartins;10.4
+PorfiroGabrielDosAnjos;AntonioMartins;7.9
+AntonioMartins;JoseVicente;12.9
+FIM_ARESTAS
